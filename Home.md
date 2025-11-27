@@ -11,5 +11,3 @@ It uses Discord's modern slash command system.
 ### Commands guide : 
 
 > 🔨 Work in progress | Sorry !
-
-#### Still need assistance ? Come find us on our [Support Server](https://discord.gg/DRDHRyZFa5) !
