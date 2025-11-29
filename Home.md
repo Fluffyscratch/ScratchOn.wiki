@@ -60,6 +60,7 @@ Example:
 See recent activity of a Scratch user (comments, loves, shares…).  
 - `limit:` = how many actions you want (ex: 20, 50, 100)  
 ⚠️ Too high a limit may cause errors.  
+
 Example:  
 
     /scratchactivity user:Fluffyscratch limit:30
@@ -96,6 +97,7 @@ Example:
 Check if a specific project is trending.  
 - `language:` → 2 letters: `en`, `fr`, `de`, `es`, etc.  
 - `limit:` → how many top trending projects to compare against  
+
 Example:  
 
     /ontrend project:123456789 language:en limit:20
@@ -124,6 +126,7 @@ Example:
 Generate Scratch-style code blocks from typed text.  
 - `code:` → write in Scratch-like syntax  
 - `style:` → block theme (choose from the dropdown)  
+
 Example:  
 
     /scratchblocks code:[when green flag clicked] style:default
@@ -174,6 +177,7 @@ Generate audio using Scratch’s text-to-speech engine.
 - `text:` → what you want it to say  
 - `voice:` → choose a voice  
 - `language:` → choose output language  
+
 Example:  
 
     /scratchtts text:"Hello ScratchOn!" voice:alto language:en
