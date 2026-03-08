@@ -8,12 +8,13 @@ It uses Discord's modern slash command system.
 * [Adding an app to my discord server](https://www.makeuseof.com/how-to-add-bots-to-discord/#how-to-add-bots-to-your-discord-server)
 * [Installing an app on my discord account and use it everywhere](https://gist.github.com/TwilightZebby/517850b65575fdb7cf2ff156d36ece9b#how-do-i-add-a-bot-as-a-user-app-to-my-account)
 
-## Quick Command Guide (Beginner-Friendly)
+## Quick Command Guide
 
-> **Important:**  
+> ⚠️ **Important:**  
 > Whenever a command asks for a *project*, *studio*, or *forum topic*, you can provide **either a full Scratch link OR just the numeric ID**.  
 > Example formats that all work:  
-> • `https://scratch.mit.edu/projects/123456789/`  
+> • `https://scratch.mit.edu/projects/123456789/` 
+> • `scratch.mit.edu/projects/123456789`
 > • `123456789`
 
 ---
@@ -78,7 +79,7 @@ Example:
 ---
 
 #### **`/modstatus project:`** ✅  
-Check if a project is rated **For Everyone (FE)** or **Not For Everyone (NFE)**.  
+Check if a project is rated **For Everyone (FE)** or **Not For Everyone (NFE)**.  This determines whether or not it appears on search and trending.
 Example:  
 
     /modstatus project:123456789
@@ -129,7 +130,7 @@ Generate Scratch-style code blocks from typed text.
 
 Example:  
 
-    /scratchblocks code:[when green flag clicked] style:default
+    /scratchblocks code:[when green flag clicked] style:Scratch 3.0
 
 ---
 
@@ -142,7 +143,7 @@ Example:
 ---
 
 #### **`/trendscore project:`** 🌟  
-Calculate a project's “trending score”.  
+Calculate a project's “trending score”.  An arbitrary measure that predicts how likely a project is to go on trending.
 Useful to compare popularity between projects.  
 Example:  
 
@@ -175,12 +176,12 @@ Example:
 #### **`/scratchtts text: voice: language:`** 🗣️  
 Generate audio using Scratch’s text-to-speech engine.  
 - `text:` → what you want it to say  
-- `voice:` → choose a voice  
-- `language:` → choose output language  
+- `voice:` → choose a voice from the dropdown
+- `language:` → choose output language from the dropdown
 
 Example:  
 
-    /scratchtts text:"Hello ScratchOn!" voice:alto language:en
+    /scratchtts text:Hello ScratchOn! voice:Alto language:English (US)
 
 ---
 
