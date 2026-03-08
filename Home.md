@@ -6,16 +6,19 @@ It uses Discord's modern slash command system.
 ## Ressources that could help you : 
 
 * [Adding an app to my discord server](https://www.makeuseof.com/how-to-add-bots-to-discord/#how-to-add-bots-to-your-discord-server)
-* [Installing an app on my discord account and use it everywhere](https://gist.github.com/TwilightZebby/517850b65575fdb7cf2ff156d36ece9b#how-do-i-add-a-bot-as-a-user-app-to-my-account)
+* [Installing an app on my discord account to use it everywhere](https://gist.github.com/TwilightZebby/517850b65575fdb7cf2ff156d36ece9b#how-do-i-add-a-bot-as-a-user-app-to-my-account)
 
 ## Quick Command Guide
 
 > ⚠️ **Important:**  
 > Whenever a command asks for a *project*, *studio*, or *forum topic*, you can provide **either a full Scratch link OR just the numeric ID**.  
-> Example formats that all work:  
+> Example formats that all work: 
+
 > • `https://scratch.mit.edu/projects/123456789/` 
-> • `scratch.mit.edu/projects/123456789`
-> • `123456789`
+
+> • `scratch.mit.edu/projects/123456789` 
+
+> • `123456789` 
 
 ---
 
